@@ -1,0 +1,11 @@
+# SYNTHETIC DEMONSTRATION DATA — NOT REAL
+item,request_type,unit_cost,available_qty,eligible_roles
+Laptop upgrade,Hardware,45000,5,Designer;Developer;Analyst;HR Executive;System Administrator
+CAD workstation,Hardware,150000,2,Designer
+Monitor,Hardware,15000,10,All
+Graphics tablet,Hardware,30000,0,Designer
+Server rack,Hardware,350000,1,System Administrator
+Design software licence,Software,20000,8,Designer
+IDE licence,Software,12000,15,Developer;System Administrator
+Analytics software,Software,80000,3,Analyst
+Admin rights,Privileged access,0,999,System Administrator;Developer

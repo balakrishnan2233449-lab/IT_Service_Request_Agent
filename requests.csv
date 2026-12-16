@@ -1,0 +1,4 @@
+# SYNTHETIC DEMONSTRATION DATA — NOT REAL
+request_id,employee_id,item,justification,duration_months
+R-701,E1042,Laptop upgrade,CAD workload,36
+R-702,E1043,IDE licence,Backend development work,12

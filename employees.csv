@@ -1,0 +1,6 @@
+﻿# SYNTHETIC DEMONSTRATION DATA — NOT REAL
+employee_id,department,role,grade,employment_status,demo_data_label
+E1042,Design,Designer,G5,Active,SYNTHETIC DEMONSTRATION DATA — NOT REAL
+E2081,IT Operations,Support Analyst,G4,Active,SYNTHETIC DEMONSTRATION DATA — NOT REAL
+E3190,Finance,Analyst,G4,Active,SYNTHETIC DEMONSTRATION DATA — NOT REAL
+E4277,Design,Design Intern,G2,Active,SYNTHETIC DEMONSTRATION DATA — NOT REAL
